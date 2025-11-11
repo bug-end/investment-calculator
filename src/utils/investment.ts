@@ -1,6 +1,6 @@
 import type { UserInputData } from '@/types/investment';
 
-interface InvestmentResults {
+export interface InvestmentResults {
   year: number;
   interest: number;
   valueEndOfYear: number;
